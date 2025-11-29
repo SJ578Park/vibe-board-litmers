@@ -1,0 +1,16 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="1200" height="630" fill="#F9FAFB"/>
+  
+  <!-- Decorative Elements -->
+  <circle cx="100" cy="100" r="300" fill="#2563EB" fill-opacity="0.05"/>
+  <circle cx="1100" cy="530" r="200" fill="#F97316" fill-opacity="0.05"/>
+  
+  <!-- Logo Container -->
+  <rect x="460" y="180" width="280" height="280" rx="60" fill="#2563EB"/>
+  <text x="600" y="380" font-family="system-ui, -apple-system, sans-serif" font-weight="bold" font-size="140" fill="white" text-anchor="middle">VB</text>
+  
+  <!-- Text -->
+  <text x="600" y="520" font-family="system-ui, -apple-system, sans-serif" font-weight="bold" font-size="48" fill="#1F2937" text-anchor="middle">VibeBoard</text>
+  <text x="600" y="570" font-family="system-ui, -apple-system, sans-serif" font-weight="medium" font-size="24" fill="#6B7280" text-anchor="middle">AI-Powered Issue Tracking for Teams</text>
+</svg>
