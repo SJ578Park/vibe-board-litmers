@@ -74,6 +74,43 @@ export default function Settings() {
                         </div>
                     </CardContent>
                 </Card>
+
+                {/* Developer Zone */}
+                <Card className="border-red-200 bg-red-50">
+                    <CardHeader>
+                        <CardTitle className="flex items-center gap-2 text-red-700">
+                            <div className="h-5 w-5 flex items-center justify-center font-mono font-bold">{ }</div>
+                            Developer Zone
+                        </CardTitle>
+                    </CardHeader>
+                    <CardContent>
+                        <div className="flex items-center justify-between">
+                            <div className="space-y-1">
+                                <span className="text-sm font-medium text-red-900">Generate Test Data</span>
+                                <p className="text-xs text-red-700">
+                                    Create a test team, project, and issues for testing purposes.
+                                </p>
+                            </div>
+                            <Button
+                                variant="outline"
+                                className="border-red-200 text-red-700 hover:bg-red-100 hover:text-red-900"
+                                onClick={async () => {
+                                    if (!user?.uid || !user?.email) return;
+                                    try {
+                                        const { generateTestData } = await import('@lib/testDataGenerator');
+                                        await generateTestData(user.uid, user.email);
+                                        alert('Test data generated successfully! Please refresh or navigate to Dashboard.');
+                                    } catch (e) {
+                                        console.error(e);
+                                        alert('Failed to generate test data.');
+                                    }
+                                }}
+                            >
+                                Generate Data
+                            </Button>
+                        </div>
+                    </CardContent>
+                </Card>
             </div>
         </div>
     );
